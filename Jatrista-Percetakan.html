@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jatrista Digital Printing – Percetakan Terluas & Terbaik di Cianjur</title>
+<meta name="description" content="Jatrista Digital Printing Cianjur – Large Format Printing, UV Flatbed, Sticker, Laser Cutting, Konveksi & Sablon, T-Shirt, A3 Docuprint. Hubungi kami via WhatsApp!">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ========== RESET & BASE ========== */
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --red:#d42b2b;
+  --red-dark:#a01e1e;
+  --red-light:#ff4040;
+  --black:#0d0d0d;
+  --dark:#1a1a1a;
+  --dark2:#252525;
+  --gray:#3a3a3a;
+  --mid:#888;
+  --light:#f2f2f2;
+  --white:#ffffff;
+  --gold:#f0a500;
+  --wa:#25d366;
+  --r:12px;
+  --shadow:0 4px 24px rgba(0,0,0,0.12);
+}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--white);color:var(--dark);overflow-x:hidden}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+ul{list-style:none}
+
+/* ========== SCROLLBAR ========== */
+::-webkit-scrollbar{width:5px}
+::-webkit-scrollbar-track{background:var(--dark)}
+::-webkit-scrollbar-thumb{background:var(--red);border-radius:10px}
+
+/* ========== ANIMATIONS ========== */
+@keyframes fadeUp{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes slideLeft{from{opacity:0;transform:translateX(-60px)}to{opacity:1;transform:translateX(0)}}
+@keyframes slideRight{from{opacity:0;transform:translateX(60px)}to{opacity:1;transform:translateX(0)}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+@keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@keyframes marquee{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes ripple{0%{transform:scale(0.8);opacity:1}100%{transform:scale(2);opacity:0}}
+@keyframes gradientShift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.reveal-left{opacity:0;transform:translateX(-40px);transition:opacity .7s ease,transform .7s ease}
+.reveal-left.visible{opacity:1;transform:translateX(0)}
+.reveal-right{opacity:0;transform:translateX(40px);transition:opacity .7s ease,transform .7s ease}
+.reveal-right.visible{opacity:1;transform:translateX(0)}
+
+/* ========== NAV ========== */
+nav{position:fixed;top:0;left:0;right:0;z-index:999;background:rgba(13,13,13,0.95);backdrop-filter:blur(16px);border-bottom:1px solid rgba(212,43,43,0.2);transition:all .3s}
+.nav-inner{max-width:1200px;margin:0 auto;padding:0 24px;height:66px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-mark{width:42px;height:42px;background:var(--red);border-radius:8px;display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue',sans-serif;font-size:22px;color:white;letter-spacing:1px;flex-shrink:0}
+.logo-text{font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:2px;color:white;line-height:1}
+.logo-text span{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:10px;font-weight:500;color:var(--mid);letter-spacing:2px;text-transform:uppercase;margin-top:1px}
+.nav-links{display:flex;align-items:center;gap:8px}
+.nav-links a{color:rgba(255,255,255,0.75);font-size:13.5px;font-weight:500;padding:8px 14px;border-radius:8px;transition:all .2s}
+.nav-links a:hover{color:white;background:rgba(255,255,255,0.07)}
+.nav-wa{background:var(--wa);color:white!important;padding:9px 18px!important;border-radius:100px!important;display:flex;align-items:center;gap:7px;font-size:13px!important;font-weight:600!important}
+.nav-wa:hover{background:#1aad53!important;transform:scale(1.03)}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:8px;background:rgba(255,255,255,0.06);border-radius:8px}
+.hamburger span{display:block;width:22px;height:2px;background:white;border-radius:2px;transition:all .3s}
+.hamburger.open span:nth-child(1){transform:rotate(45deg) translate(5px,5px)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px)}
+.mobile-menu{display:none;position:fixed;top:66px;left:0;right:0;background:rgba(13,13,13,0.98);backdrop-filter:blur(20px);padding:20px 24px 28px;z-index:998;border-bottom:1px solid rgba(212,43,43,0.2);flex-direction:column;gap:4px}
+.mobile-menu.open{display:flex}
+.mobile-menu a{color:rgba(255,255,255,0.8);font-size:15px;font-weight:500;padding:14px 16px;border-radius:10px;transition:all .2s;border-bottom:1px solid rgba(255,255,255,0.05)}
+.mobile-menu a:hover{background:rgba(255,255,255,0.06);color:white}
+.mobile-menu .nav-wa-mobile{background:var(--wa);color:white!important;margin-top:12px;text-align:center;justify-content:center;display:flex;align-items:center;gap:8px;border-radius:12px!important;border-bottom:none!important;font-weight:600!important}
+
+/* ========== HERO ========== */
+.hero{min-height:100vh;background:var(--black);position:relative;display:flex;align-items:center;overflow:hidden;padding-top:66px}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 70% 80% at 60% 50%,rgba(212,43,43,0.18) 0%,transparent 65%);z-index:1}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,0.02) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.02) 1px,transparent 1px);background-size:60px 60px;z-index:1}
+.hero-accent{position:absolute;right:-80px;top:50%;transform:translateY(-50%);width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(212,43,43,0.12),transparent 70%);z-index:1;animation:float 6s ease-in-out infinite}
+.hero-content{max-width:1200px;margin:0 auto;padding:0 24px;position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.hero-text{animation:slideLeft .9s ease both}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:9px;background:rgba(212,43,43,0.12);border:1px solid rgba(212,43,43,0.3);padding:8px 18px;border-radius:100px;margin-bottom:28px}
+.hero-eyebrow-dot{width:8px;height:8px;background:var(--red-light);border-radius:50%;animation:pulse 1.8s ease-in-out infinite}
+.hero-eyebrow span{color:var(--red-light);font-size:12px;font-weight:600;letter-spacing:2px;text-transform:uppercase}
+.hero h1{font-family:'Bebas Neue',sans-serif;font-size:clamp(52px,8vw,96px);line-height:0.95;letter-spacing:2px;color:white;margin-bottom:12px}
+.hero h1 .red{color:var(--red)}
+.hero h1 .outline{-webkit-text-stroke:2px white;color:transparent}
+.hero-sub{color:rgba(255,255,255,0.55);font-size:16px;line-height:1.75;margin-bottom:36px;max-width:440px;font-weight:300}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:48px}
+.btn-red{background:var(--red);color:white;padding:14px 28px;border-radius:100px;font-size:14px;font-weight:700;letter-spacing:0.5px;transition:all .25s;display:inline-flex;align-items:center;gap:9px;border:2px solid transparent}
+.btn-red:hover{background:var(--red-light);transform:translateY(-2px);box-shadow:0 12px 32px rgba(212,43,43,0.4)}
+.btn-outline{background:transparent;color:white;padding:14px 28px;border-radius:100px;font-size:14px;font-weight:600;border:2px solid rgba(255,255,255,0.2);transition:all .25s;display:inline-flex;align-items:center;gap:9px}
+.btn-outline:hover{border-color:white;background:rgba(255,255,255,0.06)}
+.hero-stats{display:flex;gap:28px;flex-wrap:wrap}
+.hero-stat{display:flex;flex-direction:column}
+.hero-stat-num{font-family:'Bebas Neue',sans-serif;font-size:40px;color:white;letter-spacing:1px;line-height:1}
+.hero-stat-num span{color:var(--red)}
+.hero-stat-label{font-size:12px;color:var(--mid);font-weight:500;letter-spacing:1px;text-transform:uppercase}
+.hero-visual{animation:slideRight .9s .2s ease both;position:relative}
+.hero-card-stack{position:relative;height:420px}
+.hero-card{position:absolute;border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,0.5)}
+.hero-card-main{width:100%;height:340px;background:linear-gradient(135deg,#1f0505,#3d0a0a);border:1px solid rgba(212,43,43,0.25);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;top:0;left:0}
+.hero-card-float{width:200px;height:110px;background:var(--dark2);border:1px solid rgba(255,255,255,0.08);bottom:0;right:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;animation:float 4s ease-in-out infinite}
+.print-icon{font-size:72px;filter:drop-shadow(0 0 24px rgba(212,43,43,0.6))}
+.hero-card-main h3{font-family:'Bebas Neue',sans-serif;font-size:28px;letter-spacing:3px;color:white}
+.hero-card-main p{color:var(--mid);font-size:13px;text-align:center;max-width:200px;line-height:1.6}
+.hero-card-float-num{font-family:'Bebas Neue',sans-serif;font-size:32px;color:var(--gold);letter-spacing:1px}
+.hero-card-float-label{font-size:11px;color:var(--mid);font-weight:500;letter-spacing:1.5px;text-transform:uppercase}
+
+/* ========== MARQUEE ========== */
+.marquee-bar{background:var(--red);overflow:hidden;padding:14px 0;border-top:1px solid var(--red-dark);border-bottom:1px solid var(--red-dark)}
+.marquee-track{display:flex;width:max-content;animation:marquee 22s linear infinite}
+.marquee-item{display:flex;align-items:center;gap:10px;padding:0 28px;font-family:'Bebas Neue',sans-serif;font-size:15px;letter-spacing:2px;color:white;white-space:nowrap}
+.marquee-sep{width:6px;height:6px;background:rgba(255,255,255,0.5);border-radius:50%;flex-shrink:0}
+
+/* ========== SECTION COMMON ========== */
+section{padding:80px 0}
+.container{max-width:1200px;margin:0 auto;padding:0 24px}
+.section-label{display:inline-flex;align-items:center;gap:8px;background:rgba(212,43,43,0.08);border:1px solid rgba(212,43,43,0.2);padding:6px 16px;border-radius:100px;font-size:11px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--red);margin-bottom:16px}
+.section-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(36px,5vw,56px);letter-spacing:1.5px;line-height:1.05;color:var(--dark);margin-bottom:14px}
+.section-title .red{color:var(--red)}
+.section-sub{font-size:15px;color:#666;line-height:1.75;max-width:520px;font-weight:400}
+
+/* ========== ABOUT ========== */
+.about{background:var(--dark);color:white}
+.about .section-title{color:white}
+.about .section-sub{color:rgba(255,255,255,0.5)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about-img-wrap{position:relative}
+.about-img{border-radius:20px;overflow:hidden;background:var(--gray)}
+.about-img-placeholder{height:380px;background:linear-gradient(135deg,#2a0808,#1a1a1a);border-radius:20px;display:flex;align-items:center;justify-content:center;font-size:80px;position:relative;overflow:hidden}
+.about-img-placeholder::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 30% 70%,rgba(212,43,43,0.3),transparent 60%)}
+.about-badge{position:absolute;bottom:-18px;right:-18px;background:var(--red);border-radius:16px;padding:20px 24px;text-align:center;border:4px solid var(--dark)}
+.about-badge-num{font-family:'Bebas Neue',sans-serif;font-size:42px;color:white;letter-spacing:1px;line-height:1}
+.about-badge-text{font-size:11px;color:rgba(255,255,255,0.8);font-weight:600;letter-spacing:1.5px;text-transform:uppercase;margin-top:3px}
+.about-list{display:flex;flex-direction:column;gap:20px;margin-top:28px}
+.about-item{display:flex;align-items:flex-start;gap:16px}
+.about-item-icon{width:44px;height:44px;background:rgba(212,43,43,0.12);border:1px solid rgba(212,43,43,0.25);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0}
+.about-item-title{font-size:15px;font-weight:700;color:white;margin-bottom:4px}
+.about-item-desc{font-size:13.5px;color:rgba(255,255,255,0.5);line-height:1.6}
+
+/* ========== SERVICES ========== */
+.services{background:var(--light)}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px;margin-top:48px}
+.service-card{background:white;border-radius:18px;overflow:hidden;transition:all .3s;border:1px solid #e8e8e8;cursor:pointer;position:relative}
+.service-card:hover{transform:translateY(-6px);box-shadow:0 20px 50px rgba(0,0,0,0.12);border-color:rgba(212,43,43,0.2)}
+.service-card-top{padding:28px 28px 20px;background:linear-gradient(135deg,#fff,#fafafa)}
+.service-card-icon{width:56px;height:56px;background:linear-gradient(135deg,var(--red),var(--red-dark));border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:18px;box-shadow:0 8px 20px rgba(212,43,43,0.3)}
+.service-card-name{font-size:17px;font-weight:800;color:var(--dark);margin-bottom:8px}
+.service-card-desc{font-size:13.5px;color:#777;line-height:1.65}
+.service-card-bottom{padding:16px 28px 22px;background:#fafafa;border-top:1px solid #f0f0f0;display:flex;align-items:center;justify-content:space-between}
+.service-tags{display:flex;flex-wrap:wrap;gap:6px}
+.service-tag{background:#f0f0f0;color:#555;font-size:11px;font-weight:600;padding:4px 10px;border-radius:100px;letter-spacing:0.3px}
+.service-wa-btn{background:var(--wa);color:white;padding:9px 16px;border-radius:100px;font-size:12px;font-weight:700;display:flex;align-items:center;gap:6px;white-space:nowrap;transition:all .2s;flex-shrink:0}
+.service-wa-btn:hover{background:#1aad53;transform:scale(1.05)}
+.service-card-badge{position:absolute;top:16px;right:16px;background:var(--red);color:white;font-size:10px;font-weight:700;padding:4px 10px;border-radius:100px;letter-spacing:1px;text-transform:uppercase}
+
+/* ========== WHY US ========== */
+.why{background:white}
+.why-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:24px;margin-top:52px}
+.why-card{text-align:center;padding:36px 24px;border-radius:20px;border:1.5px solid #efefef;transition:all .3s}
+.why-card:hover{border-color:rgba(212,43,43,0.25);background:rgba(212,43,43,0.02);transform:translateY(-4px)}
+.why-icon{width:68px;height:68px;background:linear-gradient(135deg,rgba(212,43,43,0.1),rgba(212,43,43,0.04));border-radius:20px;display:flex;align-items:center;justify-content:center;font-size:30px;margin:0 auto 20px}
+.why-title{font-size:15px;font-weight:800;color:var(--dark);margin-bottom:8px}
+.why-desc{font-size:13px;color:#888;line-height:1.65}
+
+/* ========== CTA STRIP ========== */
+.cta-strip{background:var(--red);padding:64px 0;position:relative;overflow:hidden}
+.cta-strip::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,var(--red-dark),var(--red),var(--red-light));background-size:200% 200%;animation:gradientShift 6s ease infinite}
+.cta-inner{position:relative;z-index:1;text-align:center}
+.cta-inner h2{font-family:'Bebas Neue',sans-serif;font-size:clamp(36px,6vw,64px);letter-spacing:2px;color:white;margin-bottom:14px}
+.cta-inner p{color:rgba(255,255,255,0.8);font-size:16px;margin-bottom:32px;font-weight:300}
+.btn-white{background:white;color:var(--red);padding:15px 32px;border-radius:100px;font-size:15px;font-weight:800;display:inline-flex;align-items:center;gap:10px;transition:all .25s;border:2px solid transparent}
+.btn-white:hover{transform:translateY(-2px);box-shadow:0 14px 40px rgba(0,0,0,0.2)}
+
+/* ========== PROCESS ========== */
+.process{background:var(--dark);padding:80px 0}
+.process .section-title{color:white}
+.process .section-sub{color:rgba(255,255,255,0.45)}
+.process-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:52px;position:relative}
+.process-steps::before{content:'';position:absolute;top:42px;left:12.5%;right:12.5%;height:2px;background:linear-gradient(90deg,var(--red),rgba(212,43,43,0.2));z-index:0}
+.process-step{text-align:center;padding:0 16px;position:relative;z-index:1}
+.process-num{width:84px;height:84px;border-radius:50%;background:var(--dark2);border:2px solid rgba(212,43,43,0.35);display:flex;align-items:center;justify-content:center;margin:0 auto 20px;font-family:'Bebas Neue',sans-serif;font-size:30px;color:var(--red);letter-spacing:1px;transition:all .3s}
+.process-step:hover .process-num{background:var(--red);border-color:var(--red);color:white;transform:scale(1.08)}
+.process-title{font-size:14px;font-weight:700;color:white;margin-bottom:8px}
+.process-desc{font-size:12.5px;color:rgba(255,255,255,0.4);line-height:1.6}
+
+/* ========== CONTACT ========== */
+.contact{background:var(--light)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;margin-top:48px}
+.contact-info{display:flex;flex-direction:column;gap:20px}
+.contact-item{display:flex;align-items:flex-start;gap:16px;background:white;padding:20px;border-radius:16px;border:1px solid #e8e8e8;transition:all .25s}
+.contact-item:hover{border-color:rgba(212,43,43,0.2);transform:translateX(4px)}
+.contact-item-icon{width:46px;height:46px;background:linear-gradient(135deg,var(--red),var(--red-dark));border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0}
+.contact-item-label{font-size:11px;font-weight:700;color:#aaa;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:5px}
+.contact-item-value{font-size:14.5px;font-weight:600;color:var(--dark);line-height:1.5}
+.contact-item-sub{font-size:12.5px;color:#888;margin-top:3px}
+.map-placeholder{background:var(--dark2);border-radius:20px;overflow:hidden;height:100%;min-height:380px;position:relative;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;border:1px solid rgba(255,255,255,0.06)}
+.map-pin{font-size:48px;animation:float 3s ease-in-out infinite}
+.map-placeholder h3{font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:2px;color:white}
+.map-placeholder p{color:var(--mid);font-size:13px;text-align:center;padding:0 32px;line-height:1.6}
+.map-btn{background:var(--red);color:white;padding:12px 24px;border-radius:100px;font-size:13px;font-weight:700;display:inline-flex;align-items:center;gap:8px;margin-top:8px;transition:all .2s}
+.map-btn:hover{background:var(--red-light);transform:scale(1.03)}
+
+/* ========== FLOATING WA ========== */
+.float-wa{position:fixed;bottom:28px;right:28px;z-index:9999;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.float-wa-bubble{background:white;padding:10px 16px;border-radius:12px 12px 0 12px;font-size:13px;font-weight:600;color:var(--dark);box-shadow:0 4px 20px rgba(0,0,0,0.12);animation:fadeIn .4s ease both;white-space:nowrap}
+.float-wa-btn{width:60px;height:60px;background:var(--wa);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;box-shadow:0 6px 28px rgba(37,211,102,0.45);transition:all .3s;cursor:pointer;text-decoration:none;position:relative}
+.float-wa-btn:hover{transform:scale(1.12);box-shadow:0 10px 40px rgba(37,211,102,0.55)}
+.float-wa-ripple{position:absolute;inset:-8px;border-radius:50%;border:2px solid var(--wa);animation:ripple 2s ease-out infinite;pointer-events:none}
+
+/* ========== FOOTER ========== */
+footer{background:var(--black);padding:48px 0 28px;border-top:1px solid rgba(255,255,255,0.04)}
+.footer-inner{max-width:1200px;margin:0 auto;padding:0 24px}
+.footer-top{display:grid;grid-template-columns:2fr 1fr 1fr;gap:48px;padding-bottom:36px;border-bottom:1px solid rgba(255,255,255,0.06)}
+.footer-brand .logo-text{font-size:26px}
+.footer-brand p{color:rgba(255,255,255,0.4);font-size:13.5px;line-height:1.7;margin-top:14px;max-width:280px}
+.footer-col h4{font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:16px}
+.footer-col ul{display:flex;flex-direction:column;gap:10px}
+.footer-col ul li a{color:rgba(255,255,255,0.6);font-size:13.5px;transition:color .2s}
+.footer-col ul li a:hover{color:var(--red-light)}
+.footer-bottom{display:flex;align-items:center;justify-content:space-between;padding-top:24px}
+.footer-copy{color:rgba(255,255,255,0.3);font-size:12.5px}
+.footer-copy span{color:var(--red)}
+.footer-socials{display:flex;gap:10px}
+.footer-social{width:34px;height:34px;background:rgba(255,255,255,0.05);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:15px;transition:all .2s}
+.footer-social:hover{background:var(--red)}
+
+/* ========== RESPONSIVE ========== */
+@media(max-width:1024px){
+  .hero-content{grid-template-columns:1fr;gap:0}
+  .hero-visual{display:none}
+  .hero{min-height:90vh;padding-bottom:60px}
+  .about-grid,.contact-grid{grid-template-columns:1fr}
+  .process-steps{grid-template-columns:repeat(2,1fr);gap:32px}
+  .process-steps::before{display:none}
+  .footer-top{grid-template-columns:1fr 1fr}
+  .footer-brand{grid-column:1/-1}
+}
+@media(max-width:768px){
+  .nav-links,.nav-wa{display:none}
+  .hamburger{display:flex}
+  .hero h1{font-size:clamp(44px,12vw,64px)}
+  .services-grid{grid-template-columns:1fr}
+  .why-grid{grid-template-columns:1fr 1fr}
+  .process-steps{grid-template-columns:1fr 1fr}
+  .footer-top{grid-template-columns:1fr}
+  .footer-brand{grid-column:auto}
+  .hero-stats{gap:20px}
+  .hero-stat-num{font-size:32px}
+  .float-wa{bottom:20px;right:20px}
+  .float-wa-btn{width:54px;height:54px;font-size:24px}
+  section{padding:60px 0}
+}
+@media(max-width:480px){
+  .hero-btns{flex-direction:column}
+  .btn-red,.btn-outline{width:100%;justify-content:center}
+  .why-grid{grid-template-columns:1fr}
+  .process-steps{grid-template-columns:1fr}
+  .service-card-bottom{flex-direction:column;align-items:flex-start;gap:12px}
+  .service-wa-btn{width:100%;justify-content:center}
+  .cta-btns{flex-direction:column;align-items:center}
+  .footer-bottom{flex-direction:column;gap:14px;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<!-- ========== NAV ========== -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="logo">
+      <div class="logo-mark">JT</div>
+      <div class="logo-text">JATRISTA
+        <span>Digital Printing</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#tentang">Tentang</a></li>
+      <li><a href="#layanan">Layanan</a></li>
+      <li><a href="#proses">Cara Pesan</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+      <li>
+        <a href="https://wa.me/6285720139000?text=Halo%20Jatrista!%20Saya%20ingin%20memesan%20cetak.%20Bisa%20bantu%3F" target="_blank" class="nav-wa">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp
+        </a>
+      </li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#tentang" onclick="closeMenu()">Tentang Kami</a>
+  <a href="#layanan" onclick="closeMenu()">Layanan & Katalog</a>
+  <a href="#proses" onclick="closeMenu()">Cara Pesan</a>
+  <a href="#kontak" onclick="closeMenu()">Kontak & Lokasi</a>
+  <a href="https://wa.me/6285720139000?text=Halo%20Jatrista!%20Saya%20ingin%20memesan%20cetak.%20Bisa%20bantu%3F" target="_blank" class="nav-wa-mobile">
+    💬 Chat WhatsApp Sekarang
+  </a>
+</div>
+
+<!-- ========== HERO ========== -->
+<section class="hero" id="beranda">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-accent"></div>
+  <div class="hero-content">
+    <div class="hero-text">
+      <div class="hero-eyebrow">
+        <div class="hero-eyebrow-dot"></div>
+        <span>Percetakan Digital Terbaik di Cianjur</span>
+      </div>
+      <h1>TERLUAS<br><span class="outline">&amp;</span><br><span class="red">TERBAIK</span></h1>
+      <p class="hero-sub">Solusi cetak digital berkualitas tinggi untuk semua kebutuhan bisnis &amp; personal Anda — dari kartu nama hingga large format printing.</p>
+      <div class="hero-btns">
+        <a href="https://wa.me/6285720139000?text=Halo%20Jatrista!%20Saya%20mau%20tanya%20soal%20harga%20cetak.%20Bisa%20bantu%3F" target="_blank" class="btn-red">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Pesan via WhatsApp
+        </a>
+        <a href="#layanan" class="btn-outline">
+          Lihat Katalog ↓
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-num">8<span>+</span></div>
+          <div class="hero-stat-label">Jenis Layanan</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">500<span>+</span></div>
+          <div class="hero-stat-label">Pelanggan Puas</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">1<span>Hari</span></div>
+          <div class="hero-stat-label">Pengerjaan Cepat</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card-stack">
+        <div class="hero-card hero-card-main">
+          <div class="print-icon">🖨️</div>
+          <h3>JATRISTA DIGITAL PRINTING</h3>
+          <p>Kualitas profesional, harga terjangkau, pengiriman tepat waktu</p>
+        </div>
+        <div class="hero-card hero-card-float">
+          <div class="hero-card-float-num">100%</div>
+          <div class="hero-card-float-label">Garansi Kualitas</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== MARQUEE ========== -->
+<div class="marquee-bar">
+  <div class="marquee-track">
+    <div class="marquee-item">Large Format Printing <span class="marquee-sep"></span></div>
+    <div class="marquee-item">UV Flatbed Printing <span class="marquee-sep"></span></div>
+    <div class="marquee-item">Sticker &amp; Cutting Sticker <span class="marquee-sep"></span></div>
+    <div class="marquee-item">Laser Cutting <span class="marquee-sep"></span></div>
+    <div class="marquee-item">Textile Printing <span class="marquee-sep"></span></div>
+    <div class="marquee-item">T-Shirt Full Printing <span class="marquee-sep"></span></div>
+    <div class="marquee-item">Konveksi &amp; Sablon <span class="marquee-sep"></span></div>
+    <div class="marquee-item">A3 Docuprint <span class="marquee-sep"></span></div>
+    <!-- duplikat -->
+    <div class="marquee-item">Large Format Printing <span class="marquee-sep"></span></div>
+    <div class="marquee-item">UV Flatbed Printing <span class="marquee-sep"></span></div>
+    <div class="marquee-item">Sticker &amp; Cutting Sticker <span class="marquee-sep"></span></div>
+    <div class="marquee-item">Laser Cutting <span class="marquee-sep"></span></div>
+    <div class="marquee-item">Textile Printing <span class="marquee-sep"></span></div>
+    <div class="marquee-item">T-Shirt Full Printing <span class="marquee-sep"></span></div>
+    <div class="marquee-item">Konveksi &amp; Sablon <span class="marquee-sep"></span></div>
+    <div class="marquee-item">A3 Docuprint <span class="marquee-sep"></span></div>
+  </div>
+</div>
+
+<!-- ========== ABOUT ========== -->
+<section class="about" id="tentang">
+  <div class="container">
+    <div class="about-grid">
+      <div class="reveal-left">
+        <div class="about-img-wrap">
+          <div class="about-img-placeholder">
+            🏭
+          </div>
+          <div class="about-badge">
+            <div class="about-badge-num">CV</div>
+            <div class="about-badge-text">Jatrista<br>Percetakan</div>
+          </div>
+        </div>
+      </div>
+      <div class="reveal-right">
+        <div class="section-label">Tentang Kami</div>
+        <h2 class="section-title">Percetakan Digital<br><span class="red">Terpercaya</span> di Cianjur</h2>
+        <p class="section-sub">CV Jatrista Percetakan hadir sebagai solusi cetak digital terlengkap di Cianjur. Kami menggunakan mesin modern dan material berkualitas untuk menghasilkan output terbaik di kelasnya.</p>
+        <div class="about-list">
+          <div class="about-item reveal" style="transition-delay:.1s">
+            <div class="about-item-icon">⚡</div>
+            <div>
+              <div class="about-item-title">Pengerjaan Cepat & Tepat</div>
+              <div class="about-item-desc">Kami memahami deadline Anda. Pengerjaan kilat 1 hari bisa kami layani untuk kebutuhan mendesak.</div>
+            </div>
+          </div>
+          <div class="about-item reveal" style="transition-delay:.2s">
+            <div class="about-item-icon">🎨</div>
+            <div>
+              <div class="about-item-title">Teknologi Cetak Terkini</div>
+              <div class="about-item-desc">Mesin UV Flatbed, Large Format, Laser Cutting, dan Textile Printing terbaru untuk hasil yang tajam dan warna yang akurat.</div>
+            </div>
+          </div>
+          <div class="about-item reveal" style="transition-delay:.3s">
+            <div class="about-item-icon">💬</div>
+            <div>
+              <div class="about-item-title">Konsultasi Desain Gratis</div>
+              <div class="about-item-desc">Tim kami siap membantu dari konsultasi hingga desain. Tidak punya file? Kami bantu buatkan!</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SERVICES ========== -->
+<section class="services" id="layanan">
+  <div class="container">
+    <div class="reveal" style="text-align:center">
+      <div class="section-label" style="margin:0 auto 16px">Katalog Layanan</div>
+      <h2 class="section-title" style="text-align:center">Semua <span class="red">Layanan</span> Kami</h2>
+      <p class="section-sub" style="margin:0 auto;text-align:center">Klik tombol WhatsApp pada setiap layanan untuk langsung terhubung dengan tim kami dan mendapatkan penawaran terbaik.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <!-- 1 -->
+      <div class="service-card reveal" style="transition-delay:.05s">
+        <div class="service-card-badge">Unggulan</div>
+        <div class="service-card-top">
+          <div class="service-card-icon">🖨️</div>
+          <div class="service-card-name">Large Format Printing</div>
+          <div class="service-card-desc">Cetak ukuran besar berkualitas tinggi untuk spanduk, banner, backdrop, wallpaper, dan berbagai kebutuhan display outdoor maupun indoor.</div>
+        </div>
+        <div class="service-card-bottom">
+          <div class="service-tags">
+            <span class="service-tag">Spanduk</span>
+            <span class="service-tag">Banner</span>
+            <span class="service-tag">Backdrop</span>
+          </div>
+          <a href="https://wa.me/6285720139000?text=Halo%20Jatrista!%20Saya%20mau%20tanya%20tentang%20Large%20Format%20Printing.%20Bisa%20bantu%3F" target="_blank" class="service-wa-btn">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Pesan
+          </a>
+        </div>
+      </div>
+
+      <!-- 2 -->
+      <div class="service-card reveal" style="transition-delay:.1s">
+        <div class="service-card-top">
+          <div class="service-card-icon">✨</div>
+          <div class="service-card-name">UV Flatbed Printing</div>
+          <div class="service-card-desc">Cetak langsung ke berbagai media keras seperti akrilik, kayu, kaca, keramik, dan banyak lagi. Hasil glossy, tahan lama, dan warna vivid.</div>
+        </div>
+        <div class="service-card-bottom">
+          <div class="service-tags">
+            <span class="service-tag">Akrilik</span>
+            <span class="service-tag">Kayu</span>
+            <span class="service-tag">Kaca</span>
+          </div>
+          <a href="https://wa.me/6285720139000?text=Halo%20Jatrista!%20Saya%20mau%20tanya%20tentang%20UV%20Flatbed%20Printing.%20Bisa%20bantu%3F" target="_blank" class="service-wa-btn">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Pesan
+          </a>
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="service-card reveal" style="transition-delay:.15s">
+        <div class="service-card-top">
+          <div class="service-card-icon">🏷️</div>
+          <div class="service-card-name">Sticker & Cutting Sticker</div>
+          <div class="service-card-desc">Stiker custom berbagai ukuran dan bentuk. Cutting sticker presisi tinggi untuk branding kendaraan, produk, dan kebutuhan dekoratif lainnya.</div>
+        </div>
+        <div class="service-card-bottom">
+          <div class="service-tags">
+            <span class="service-tag">Label</span>
+            <span class="service-tag">Cutting</span>
+            <span class="service-tag">Vinyl</span>
+          </div>
+          <a href="https://wa.me/6285720139000?text=Halo%20Jatrista!%20Saya%20mau%20tanya%20tentang%20Sticker%20%26%20Cutting%20Sticker.%20Bisa%20bantu%3F" target="_blank" class="service-wa-btn">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Pesan
+          </a>
+        </div>
+      </div>
+
+      <!-- 4 -->
+      <div class="service-card reveal" style="transition-delay:.2s">
+        <div class="service-card-top">
+          <div class="service-card-icon">🔦</div>
+          <div class="service-card-name">Laser Cutting</div>
+          <div class="service-card-desc">Pemotongan laser presisi tinggi untuk akrilik, MDF, kayu, kulit, dan material lainnya. Cocok untuk dekorasi, signage, dan produk custom.</div>
+        </div>
+        <div class="service-card-bottom">
+          <div class="service-tags">
+            <span class="service-tag">Akrilik</span>
+            <span class="service-tag">MDF</span>
+            <span class="service-tag">Engraving</span>
+          </div>
+          <a href="https://wa.me/6285720139000?text=Halo%20Jatrista!%20Saya%20mau%20tanya%20tentang%20Laser%20Cutting.%20Bisa%20bantu%3F" target="_blank" class="service-wa-btn">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Pesan
+          </a>
+        </div>
+      </div>
+
+      <!-- 5 -->
+      <div class="service-card reveal" style="transition-delay:.25s">
+        <div class="service-card-top">
+          <div class="service-card-icon">👕</div>
+          <div class="service-card-name">T-Shirt Full Printing</div>
+          <div class="service-card-desc">Cetak kaos full color dengan teknologi DTF atau sublimasi. Warna cerah, tahan cuci, dan detail gambar sempurna. Minimum order fleksibel.</div>
+        </div>
+        <div class="service-card-bottom">
+          <div class="service-tags">
+            <span class="service-tag">DTF</span>
+            <span class="service-tag">Sublimasi</span>
+            <span class="service-tag">Custom</span>
+          </div>
+          <a href="https://wa.me/6285720139000?text=Halo%20Jatrista!%20Saya%20mau%20tanya%20tentang%20T-Shirt%20Full%20Printing.%20Bisa%20bantu%3F" target="_blank" class="service-wa-btn">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Pesan
+          </a>
+        </div>
+      </div>
+
+      <!-- 6 -->
+      <div class="service-card reveal" style="transition-delay:.3s">
+        <div class="service-card-top">
+          <div class="service-card-icon">🧵</div>
+          <div class="service-card-name">Konveksi & Sablon</div>
+          <div class="service-card-desc">Produksi seragam, polo shirt, jaket, dan pakaian custom dalam jumlah besar. Sablon manual &amp; digital tersedia dengan berbagai pilihan bahan berkualitas.</div>
+        </div>
+        <div class="service-card-bottom">
+          <div class="service-tags">
+            <span class="service-tag">Seragam</span>
+            <span class="service-tag">Polo</span>
+            <span class="service-tag">Jaket</span>
+          </div>
+          <a href="https://wa.me/6285720139000?text=Halo%20Jatrista!%20Saya%20mau%20tanya%20tentang%20Konveksi%20%26%20Sablon.%20Bisa%20bantu%3F" target="_blank" class="service-wa-btn">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Pesan
+          </a>
+        </div>
+      </div>
+
+      <!-- 7 -->
+      <div class="service-card reveal" style="transition-delay:.35s">
+        <div class="service-card-top">
+          <div class="service-card-icon">🖼️</div>
+          <div class="service-card-name">Textile Printing</div>
+          <div class="service-card-desc">Cetak motif pada kain dengan teknologi sublimasi dan DTF. Cocok untuk bendera, tablecloths, tote bag, dan kain display event.</div>
+        </div>
+        <div class="service-card-bottom">
+          <div class="service-tags">
+            <span class="service-tag">Kain</span>
+            <span class="service-tag">Bendera</span>
+            <span class="service-tag">Tote Bag</span>
+          </div>
+          <a href="https://wa.me/6285720139000?text=Halo%20Jatrista!%20Saya%20mau%20tanya%20tentang%20Textile%20Printing.%20Bisa%20bantu%3F" target="_blank" class="service-wa-btn">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Pesan
+          </a>
+        </div>
+      </div>
+
+      <!-- 8 -->
+      <div class="service-card reveal" style="transition-delay:.4s">
+        <div class="service-card-top">
+          <div class="service-card-icon">📄</div>
+          <div class="service-card-name">A3 Docuprint</div>
+          <div class="service-card-desc">Fotokopi dan cetak dokumen A3/A4 berkualitas tinggi, baik hitam-putih maupun warna. Cepat, murah, dan hasil bersih untuk dokumen penting Anda.</div>
+        </div>
+        <div class="service-card-bottom">
+          <div class="service-tags">
+            <span class="service-tag">Fotokopi</span>
+            <span class="service-tag">Print A3</span>
+            <span class="service-tag">Warna</span>
+          </div>
+          <a href="https://wa.me/6285720139000?text=Halo%20Jatrista!%20Saya%20mau%20tanya%20tentang%20A3%20Docuprint.%20Bisa%20bantu%3F" target="_blank" class="service-wa-btn">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Pesan
+          </a>
+        </div>
+      </div>
+
+      <!-- 9 - Bonus -->
+      <div class="service-card reveal" style="transition-delay:.45s">
+        <div class="service-card-badge">Baru</div>
+        <div class="service-card-top">
+          <div class="service-card-icon">📇</div>
+          <div class="service-card-name">Kartu Nama & ID Card</div>
+          <div class="service-card-desc">Kartu nama profesional dengan finishing glossy, matte, spot UV, atau emboss. ID Card PVC dengan tali dan clip. Desain bisa kami bantu.</div>
+        </div>
+        <div class="service-card-bottom">
+          <div class="service-tags">
+            <span class="service-tag">Glossy</span>
+            <span class="service-tag">Matte</span>
+            <span class="service-tag">PVC</span>
+          </div>
+          <a href="https://wa.me/6285720139000?text=Halo%20Jatrista!%20Saya%20mau%20tanya%20tentang%20Kartu%20Nama%20%26%20ID%20Card.%20Bisa%20bantu%3F" target="_blank" class="service-wa-btn">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Pesan
+          </a>
+        </div>
+      </div>
+
+      <!-- 10 - Bonus -->
+      <div class="service-card reveal" style="transition-delay:.5s">
+        <div class="service-card-top">
+          <div class="service-card-icon">📦</div>
+          <div class="service-card-name">Brosur, Flyer & Poster</div>
+          <div class="service-card-desc">Cetak brosur, flyer, dan poster untuk promosi bisnis Anda. Berbagai ukuran tersedia (A3, A4, A5). Full color, finishing pilihan, harga kompetitif.</div>
+        </div>
+        <div class="service-card-bottom">
+          <div class="service-tags">
+            <span class="service-tag">A4/A5</span>
+            <span class="service-tag">Lipat 3</span>
+            <span class="service-tag">Full Color</span>
+          </div>
+          <a href="https://wa.me/6285720139000?text=Halo%20Jatrista!%20Saya%20mau%20tanya%20tentang%20Brosur%2C%20Flyer%20%26%20Poster.%20Bisa%20bantu%3F" target="_blank" class="service-wa-btn">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Pesan
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========== WHY US ========== -->
+<section class="why" id="keunggulan">
+  <div class="container">
+    <div class="reveal" style="text-align:center">
+      <div class="section-label" style="margin:0 auto 16px">Kenapa Kami</div>
+      <h2 class="section-title" style="text-align:center">Keunggulan <span class="red">Jatrista</span></h2>
+      <p class="section-sub" style="margin:0 auto;text-align:center">Kami berkomitmen memberikan layanan percetakan terbaik dengan standar kualitas profesional.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal" style="transition-delay:.05s">
+        <div class="why-icon">⚡</div>
+        <div class="why-title">Pengerjaan Express</div>
+        <div class="why-desc">Butuh cepat? Layanan 1 hari jadi tersedia untuk orderan mendesak dengan biaya yang transparan.</div>
+      </div>
+      <div class="why-card reveal" style="transition-delay:.1s">
+        <div class="why-icon">🎯</div>
+        <div class="why-title">Kualitas Terjamin</div>
+        <div class="why-desc">Mesin modern dan material premium memastikan setiap cetakan keluar dengan hasil maksimal.</div>
+      </div>
+      <div class="why-card reveal" style="transition-delay:.15s">
+        <div class="why-icon">💰</div>
+        <div class="why-title">Harga Kompetitif</div>
+        <div class="why-desc">Harga bersaing tanpa mengorbankan kualitas. Diskon menarik untuk order dalam jumlah besar.</div>
+      </div>
+      <div class="why-card reveal" style="transition-delay:.2s">
+        <div class="why-icon">🎨</div>
+        <div class="why-title">Bantu Desain</div>
+        <div class="why-desc">Tidak punya file siap cetak? Tim desainer kami siap membantu membuat desain yang menarik.</div>
+      </div>
+      <div class="why-card reveal" style="transition-delay:.25s">
+        <div class="why-icon">📦</div>
+        <div class="why-title">Siap Antar</div>
+        <div class="why-desc">Layanan pengiriman ke seluruh wilayah Cianjur dan sekitarnya. Pesanan aman dan tepat waktu.</div>
+      </div>
+      <div class="why-card reveal" style="transition-delay:.3s">
+        <div class="why-icon">📞</div>
+        <div class="why-title">Respon Cepat</div>
+        <div class="why-desc">Tim kami responsif via WhatsApp. Konsultasi gratis kapan saja, hari kerja maupun weekend.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CTA STRIP ========== -->
+<div class="cta-strip">
+  <div class="container">
+    <div class="cta-inner reveal">
+      <h2>SIAP CETAK SEKARANG?</h2>
+      <p>Hubungi kami via WhatsApp dan dapatkan penawaran terbaik hari ini!</p>
+      <div class="cta-btns" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap">
+        <a href="https://wa.me/6285720139000?text=Halo%20Jatrista!%20Saya%20mau%20pesan%20cetak.%20Bisa%20kasih%20info%20harga%3F" target="_blank" class="btn-white">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="#d42b2b"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Chat WhatsApp Sekarang
+        </a>
+        <a href="tel:085720139000" style="background:rgba(255,255,255,0.15);color:white;padding:15px 28px;border-radius:100px;font-size:15px;font-weight:700;display:inline-flex;align-items:center;gap:9px;border:2px solid rgba(255,255,255,0.3);transition:all .25s">
+          📞 Telepon Langsung
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== PROCESS ========== -->
+<section class="process" id="proses">
+  <div class="container">
+    <div class="reveal" style="text-align:center">
+      <div class="section-label" style="margin:0 auto 16px">Cara Pesan</div>
+      <h2 class="section-title" style="text-align:center;color:white">Cara <span class="red">Pesan</span> Mudah</h2>
+      <p class="section-sub" style="margin:0 auto;text-align:center;color:rgba(255,255,255,0.45)">Proses pemesanan simpel, cukup 4 langkah!</p>
+    </div>
+    <div class="process-steps">
+      <div class="process-step reveal" style="transition-delay:.05s">
+        <div class="process-num">01</div>
+        <div class="process-title">Hubungi via WhatsApp</div>
+        <div class="process-desc">Chat kami dan ceritakan kebutuhan cetak Anda. Konsultasi gratis!</div>
+      </div>
+      <div class="process-step reveal" style="transition-delay:.15s">
+        <div class="process-num">02</div>
+        <div class="process-title">Kirim File Desain</div>
+        <div class="process-desc">Kirim file desain Anda atau minta kami bantu dibuatkan. Format CDR, AI, PDF, JPG diterima.</div>
+      </div>
+      <div class="process-step reveal" style="transition-delay:.25s">
+        <div class="process-num">03</div>
+        <div class="process-title">Konfirmasi & Bayar</div>
+        <div class="process-desc">Setujui harga dan konfirmasi pesanan. Pembayaran bisa DP 50% atau lunas di muka.</div>
+      </div>
+      <div class="process-step reveal" style="transition-delay:.35s">
+        <div class="process-num">04</div>
+        <div class="process-title">Terima Pesanan</div>
+        <div class="process-desc">Pesanan selesai dikerjakan dan siap diambil atau dikirim ke lokasi Anda!</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section class="contact" id="kontak">
+  <div class="container">
+    <div class="reveal" style="text-align:center">
+      <div class="section-label" style="margin:0 auto 16px">Kontak & Lokasi</div>
+      <h2 class="section-title" style="text-align:center">Temukan <span class="red">Kami</span></h2>
+      <p class="section-sub" style="margin:0 auto;text-align:center">Kunjungi toko kami atau hubungi via WhatsApp untuk konsultasi dan pemesanan.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal-left">
+        <div class="contact-item">
+          <div class="contact-item-icon">📍</div>
+          <div>
+            <div class="contact-item-label">Alamat</div>
+            <div class="contact-item-value">Jl. Slamet Riyadi, Pamoyanan</div>
+            <div class="contact-item-sub">Kec. Cianjur, Kabupaten Cianjur, Jawa Barat 43212</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">📱</div>
+          <div>
+            <div class="contact-item-label">WhatsApp / Telepon</div>
+            <div class="contact-item-value">0857-2013-9000</div>
+            <div class="contact-item-sub">Senin – Sabtu, 08.00 – 21.00 WIB</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">🕐</div>
+          <div>
+            <div class="contact-item-label">Jam Operasional</div>
+            <div class="contact-item-value">Senin – Sabtu: 08.00 – 21.00 WIB</div>
+            <div class="contact-item-sub">Minggu: 09.00 – 17.00 WIB</div>
+          </div>
+        </div>
+        <a href="https://wa.me/6285720139000?text=Halo%20Jatrista!%20Saya%20ingin%20memesan%20cetak.%20Bisa%20bantu%3F" target="_blank" class="btn-red" style="width:100%;justify-content:center;margin-top:8px">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Hubungi Kami Sekarang
+        </a>
+      </div>
+      <div class="reveal-right">
+        <div class="map-placeholder">
+          <div class="map-pin">📍</div>
+          <h3>JATRISTA DIGITAL PRINTING</h3>
+          <p>Jl. Slamet Riyadi, Pamoyanan<br>Kec. Cianjur, Kab. Cianjur<br>Jawa Barat 43212</p>
+          <a href="https://maps.google.com/?q=Jl.+Slamet+Riyadi+Pamoyanan+Cianjur+Jawa+Barat" target="_blank" class="map-btn">
+            🗺️ Buka di Google Maps
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo">
+          <div class="logo-mark">JT</div>
+          <div class="logo-text">JATRISTA
+            <span>Digital Printing</span>
+          </div>
+        </div>
+        <p>Percetakan digital terluas dan terbaik di Cianjur. Kami hadir untuk mewujudkan semua kebutuhan cetak Anda dengan kualitas profesional dan harga terjangkau.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Layanan</h4>
+        <ul>
+          <li><a href="#layanan">Large Format Printing</a></li>
+          <li><a href="#layanan">UV Flatbed Printing</a></li>
+          <li><a href="#layanan">Sticker & Cutting</a></li>
+          <li><a href="#layanan">Laser Cutting</a></li>
+          <li><a href="#layanan">Konveksi & Sablon</a></li>
+          <li><a href="#layanan">A3 Docuprint</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Kontak</h4>
+        <ul>
+          <li><a href="tel:085720139000">📞 0857-2013-9000</a></li>
+          <li><a href="https://wa.me/6285720139000" target="_blank">💬 WhatsApp</a></li>
+          <li><a href="#kontak">📍 Jl. Slamet Riyadi, Cianjur</a></li>
+          <li><a href="#">🕐 Buka 08.00 – 21.00</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2025 <span>CV Jatrista Percetakan</span>. All rights reserved. Jl. Slamet Riyadi, Cianjur.</div>
+      <div class="footer-socials">
+        <a href="https://wa.me/6285720139000" target="_blank" class="footer-social">💬</a>
+        <a href="tel:085720139000" class="footer-social">📞</a>
+        <a href="https://maps.google.com/?q=Jl.+Slamet+Riyadi+Pamoyanan+Cianjur" target="_blank" class="footer-social">📍</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ========== FLOATING WA ========== -->
+<div class="float-wa" id="floatWa">
+  <div class="float-wa-bubble" id="waBubble">Halo! Ada yang bisa kami bantu? 👋</div>
+  <a href="https://wa.me/6285720139000?text=Halo%20Jatrista!%20Saya%20mau%20tanya%20tentang%20layanan%20cetak.%20Bisa%20bantu%3F" target="_blank" class="float-wa-btn">
+    <div class="float-wa-ripple"></div>
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+</div>
+
+<script>
+// ---- HAMBURGER ----
+function toggleMenu(){
+  document.getElementById('hamburger').classList.toggle('open');
+  document.getElementById('mobileMenu').classList.toggle('open');
+}
+function closeMenu(){
+  document.getElementById('hamburger').classList.remove('open');
+  document.getElementById('mobileMenu').classList.remove('open');
+}
+document.addEventListener('click',function(e){
+  const menu=document.getElementById('mobileMenu');
+  const hamburger=document.getElementById('hamburger');
+  if(menu.classList.contains('open')&&!menu.contains(e.target)&&!hamburger.contains(e.target)){closeMenu();}
+});
+
+// ---- SCROLL REVEAL ----
+const revealEls=document.querySelectorAll('.reveal,.reveal-left,.reveal-right');
+const observer=new IntersectionObserver((entries)=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){entry.target.classList.add('visible');}
+  });
+},{threshold:0.12,rootMargin:'0px 0px -40px 0px'});
+revealEls.forEach(el=>observer.observe(el));
+
+// ---- NAVBAR SCROLL ----
+window.addEventListener('scroll',function(){
+  const nav=document.getElementById('navbar');
+  if(window.scrollY>60){nav.style.background='rgba(13,13,13,0.98)';nav.style.boxShadow='0 4px 20px rgba(0,0,0,0.3)';}
+  else{nav.style.background='rgba(13,13,13,0.95)';nav.style.boxShadow='none';}
+});
+
+// ---- WA BUBBLE HIDE ON CLICK ----
+let bubbleHidden=false;
+document.getElementById('floatWa').addEventListener('click',function(){
+  if(!bubbleHidden){
+    const bubble=document.getElementById('waBubble');
+    bubble.style.opacity='0';
+    bubble.style.transition='opacity .3s';
+    setTimeout(()=>bubble.style.display='none',300);
+    bubbleHidden=true;
+  }
+});
+
+// ---- AUTO HIDE BUBBLE AFTER 5s ----
+setTimeout(function(){
+  if(!bubbleHidden){
+    const bubble=document.getElementById('waBubble');
+    bubble.style.opacity='0';
+    bubble.style.transition='opacity .5s';
+    setTimeout(()=>bubble.style.display='none',500);
+    bubbleHidden=true;
+  }
+},5000);
+
+// ---- SMOOTH ANCHOR ----
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',function(e){
+    const href=this.getAttribute('href');
+    if(href==='#')return;
+    const target=document.querySelector(href);
+    if(target){e.preventDefault();target.scrollIntoView({behavior:'smooth',block:'start'});}
+  });
+});
+</script>
+</body>
+</html>
